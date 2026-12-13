@@ -3,14 +3,14 @@
 <table align="center"><tr><td>
 
 <pre>
-  BUILDING DIRECTORY                          open since 2026 · never closes
-  ─────────────────────────────────────────────────────────────────────────
-  RF   ROOFTOP ............ <a href="#rooftop">the wild ideas</a>
-  02   SECOND FLOOR ....... <a href="#floor-02">the learning laboratory</a>
-  01   FIRST FLOOR ........ <a href="#floor-01">the workshop</a>
-  G    GROUND ............. <a href="#ground">things i've shipped</a>
-  B1   BASEMENT ........... <a href="#basement">the failed experiments</a>
-  ✉    MAILBOX ............ <a href="#mailbox">by the front door</a>
+BUILDING DIRECTORY · open since 2026
+────────────────────────────────────
+RF  <a href="#rooftop">the wild ideas</a>
+02  <a href="#floor-02">the learning laboratory</a>
+01  <a href="#floor-01">the workshop</a>
+G   <a href="#ground">things i've shipped</a>
+B1  <a href="#basement">the failed experiments</a>
+✉   <a href="#mailbox">the mailbox</a>
 </pre>
 
 </td></tr></table>
